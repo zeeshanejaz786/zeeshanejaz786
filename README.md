@@ -16,6 +16,15 @@ I work mostly with WordPress, PHP, JavaScript, performance optimization, technic
 
 ## Products
 
+### ZEJ Base
+
+ZEJ Base is the WordPress starter theme I build every client site on, published here as open-source reference code so you can read exactly how I work.
+
+It is a classic theme, not a block theme or a page builder, with one admin panel for SEO, JSON-LD schema, security hardening, SMTP email, and an asset builder. Templates and CSS stay in code. It is the same foundation under my client work, not a stripped-down demo, and it went through an adversarial security audit before release.
+
+- GitHub: https://github.com/zeeshanejaz786/zej-base
+- License: GPLv2 or later
+
 ### ZEJ Forms
 
 ZEJ Forms is my first public WordPress plugin.
