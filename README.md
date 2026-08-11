@@ -34,6 +34,15 @@ It is an honest, complete forms plugin for WordPress with visual form building, 
 - WordPress.org: https://wordpress.org/plugins/zej-forms/
 - Product page: https://zeeshanejaz.com/plugins/zej-forms/
 
+### ZEJ Mediatidy
+
+ZEJ Mediatidy is a free WordPress media-library cleanup plugin for sites with years of accumulated uploads. It finds unused images, detects duplicates by file contents, converts JPEG and PNG to WebP, compresses oversized files, and keeps cleanup recoverable with trash and restore tools.
+
+Everything runs on the site's own server. There is no account, API key, upload queue, image limit, or external processing service.
+
+- WordPress.org: https://wordpress.org/plugins/zej-mediatidy/
+- Product page: https://zeeshanejaz.com/plugins/zej-mediatidy/
+
 ## Selected Work
 
 My portfolio includes custom WordPress websites, B2B portals, hybrid battery business sites, healthcare websites, engineering consulting sites, and performance-focused business websites.
